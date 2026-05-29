@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  padding: 0;
+  /* Matches your radial gradient */
+  background: radial-gradient(circle at center, #363d45 0%, #1e2226 100%);
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+  min-height: 100vh;
+}
