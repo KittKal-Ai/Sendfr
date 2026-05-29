@@ -22,6 +22,11 @@
 
 .hero {
   position: relative;
+  width: 100%;
+  box-sizing: border-box; /* Ensures padding is inside, not outside */
+  padding: 0 15px;
+  display: flex;
+  justify-content: center;
 
   .base,
   .framework,
