@@ -1,6 +1,7 @@
 * {
-  outline: 1px solid red !important;
+  outline: 1px solid red !important; /* Keep this for debugging, remove when you're done */
 }
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
@@ -23,10 +24,20 @@
 .hero {
   position: relative;
   width: 100%;
-  box-sizing: border-box; /* Ensures padding is inside, not outside */
+  box-sizing: border-box; 
   padding: 0 15px;
   display: flex;
+  flex-direction: column; /* Forces the image to stack correctly */
+  align-items: center;    /* Centers the image perfectly on the horizontal axis */
   justify-content: center;
+
+  /* ---> THE FIX: Targets any standard image you drop in the hero section <--- */
+  img {
+    max-width: 100%; /* Never wider than the phone screen */
+    height: auto;    /* Prevents distortion */
+    display: block;  
+    margin: 0 auto;  /* Locks it to the center */
+  }
 
   .base,
   .framework,
@@ -67,11 +78,12 @@
   @media (max-width: 600px) {
   .hero .framework,
   .hero .vite {
-    transform: none; /* Disables the 3D rotation on small phones */
+    transform: none; 
     position: relative;
     top: auto;
-    width: 80%;      /* Ensures they don't overflow */
-    margin: 0 auto;}
+    width: 80%;      
+    margin: 0 auto;
+    }
   }
 }
 
