@@ -1,7 +1,3 @@
-* {
-  outline: 1px solid red !important; /* Keep this for debugging, remove when you're done */
-}
-
 .counter {
   font-size: 16px;
   padding: 5px 10px;
