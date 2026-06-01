@@ -1,4 +1,5 @@
-import './App.css'; // Make sure the responsive hero CSS we wrote is loaded
+import './App.css'; 
+import { Analytics } from "@vercel/analytics/next";
 
 function App() {
   return (
@@ -9,7 +10,7 @@ function App() {
         <img src="/logo.png" alt="Sendfr Logo" />
       </div>
       
-      {/* 2. YOUR ORIGINAL MAIN CONTENT */}
+      {/* 2. MAIN CONTENT */}
       <div className="content" style={{ padding: '20px', maxWidth: '800px', margin: 'auto', textAlign: 'center' }}>
         <h2>Your On-Demand Shipping Solution</h2>
         <p>Sendfr makes shipping documents and small items easier than ever. Get transparent pricing, real-time GPS tracking, and reliable delivery right at your fingertips.</p>
@@ -35,11 +36,14 @@ function App() {
         </div>
       </div>
 
-      {/* 3. YOUR ORIGINAL DOWNLOAD SECTION */}
+      {/* 3. DOWNLOAD SECTION */}
       <div className="download-section" style={{ marginTop: '50px', padding: '40px', backgroundColor: '#1a1a1a', color: 'white', textAlign: 'center' }}>
         <h2>Coming Soon to Your App Store</h2>
         <p>We're putting the finishing touches on the Sendfr app. Check back soon to download.</p>
       </div>
+
+      {/* 4. VERCEL ANALYTICS COMPONENT */}
+      <Analytics />
 
     </main>
   );
