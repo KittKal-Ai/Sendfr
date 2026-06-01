@@ -1,7 +1,18 @@
 import './App.css'; 
 import { Analytics } from '@vercel/analytics/react';
+import ReactGA from 'react-ga4';
+
+
+ReactGA.initialize("G-9JTBBGCNNM");
 
 function App() {
+
+  // 4. pageview when the app loads
+  useEffect(() => {
+    ReactGA.send({ hitType: "pageview", page: window.location.pathname });
+  }, []);
+
+
   return (
     <main>
       
