@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import './App.css'; 
 import { Analytics } from '@vercel/analytics/react';
 import ReactGA from 'react-ga4';
